@@ -1,0 +1,8 @@
+bin/
+host_key
+host_key.pub
+*.log
+.DS_Store
+.vscode/
+.idea/
+
